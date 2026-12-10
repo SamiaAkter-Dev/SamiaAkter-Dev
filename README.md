@@ -135,27 +135,18 @@ Fast, interactive experiences with **React & Next.js**
 <br/>
 
 <!-- GitHub Stats Section -->
+<!-- GitHub Stats Section -->
 <div align="center">
 
 ## 📊 MY GITHUB WORLD
 
-<table>
-<tr>
-<td align="center" width="54%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=SamiaAkter-Dev&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=ec4899&icon_color=a855f7&text_color=cbd5e1"/>
-</td>
-<td align="center" width="46%">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamiaAkter-Dev&layout=compact&hide_border=true&bg_color=0b0f19&title_color=ec4899&text_color=cbd5e1"/>
-</td>
-</tr>
-</table>
-
 <img width="75%" src="https://streak-stats.demolab.com?user=SamiaAkter-Dev&hide_border=true&background=0b0f19&ring=ec4899&fire=a855f7&currStreakLabel=ec4899&sideLabels=a855f7&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8"/>
 
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SamiaAkter-Dev&bg_color=0b0f19&color=ec4899&line=a855f7&point=ffffff&area=true&hide_border=true"/>
+
 </div>
-
-<br/>
-
 <!-- Footer & Quote Section -->
 <div align="center">
 
